@@ -79,6 +79,15 @@ My work spans exploratory data analysis, predictive modeling with Scikit-learn, 
 
 ## 🚀 Featured Projects
 
+### ✨ [DocuMind — Grounded Document Intelligence](https://github.com/VarunChinta007/Documind-RAG)
+> **Generative AI & Retrieval-Augmented Generation (RAG) Application**  
+- **Tech Stack:** `Python` • `Streamlit` • `Docling` • `Hugging Face (MiniLM)` • `Qdrant` • `LangChain` • `Google Gemini`
+- **What it does:** A local-first RAG assistant that lets users ingest documents (`PDF`, `DOCX`, `PPTX`, `HTML`, `Markdown`) and public web pages, store semantic embeddings locally, and ask contextual questions with grounded, streaming answers—or run zero-key **Local Search**.
+- **Key Highlights:** Unified Docling multi-format ingestion, `AutoTokenizer`-aligned chunking with `UUIDv5` deduplication, cosine similarity threshold gating, Light/Dark theme switcher, source-cited responses, Markdown transcript export, and 32 automated unit/UI tests.
+- **Repository:** [View on GitHub →](https://github.com/VarunChinta007/Documind-RAG) • **Live App:** [Open on Streamlit →](https://documind-app-rag.streamlit.app/)
+
+---
+
 ### 📊 [Student Performance Analytics](https://github.com/VarunChinta007/student-performance-analytics)
 > **Data Science & Machine Learning Application**  
 - **Tech Stack:** `Python` • `Pandas` • `NumPy` • `Scikit-learn` • `Matplotlib` • `Seaborn` • `Streamlit` • `Jupyter`
